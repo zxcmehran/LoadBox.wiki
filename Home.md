@@ -5,7 +5,8 @@ LoadBox is a set of scripts crafted to help people set up a secure automated dow
 
 The aim is to create a *reliable*, *controllable*, *always-available* and *secure* solution for setting up an automated downloader station without being worried of storage limitations.
 
-Its mainly designed to run on [Raspberry Pi](http://www.raspberrypi.org/), but it can be used on other similar unix-based systems and even virtual boxes. The solution is not limited to a specific architecture and can run on all variants of x86, ARM, etc.
+Its mainly designed to run on [Raspberry Pi](http://www.raspberrypi.org/), but it can be used on other similar unix-based systems and even virtual boxes. The solution is not limited to a specific architecture and can run on all variants of x86, ARM, etc. It can run on Mac and Windows (usign [cygwin](https://www.cygwin.com/
+)) with some considerations.
 
 ## Features
 * Supports Direct HTTP(S)/FTP/SFTP URLs, BitTorrents and Metalinks.

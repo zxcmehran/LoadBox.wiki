@@ -25,7 +25,7 @@ Its mainly designed to run on [Raspberry Pi](http://www.raspberrypi.org/), but i
 
 * Supports download speed limitation scheduling.
 
-* Supports Push Notifications on download completetion / fail.
+* Supports Push Notifications on download completion / fail.
 
 ## Dependencies
 LoadBox is implemented using Bash and Python2.7 scripts. That would be not a problem as almost all distros have them.

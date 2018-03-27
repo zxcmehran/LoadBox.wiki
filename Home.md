@@ -27,6 +27,8 @@ Its mainly designed to run on [Raspberry Pi](http://www.raspberrypi.org/), but i
 
 * Supports Push Notifications on download completion / fail.
 
+* Supports generating and automatically renewing **Let's Encrypt** free HTTPS certificates.
+
 ## Dependencies
 LoadBox is implemented using Bash and Python2.7 scripts. That would be not a problem as almost all distros have them.
 
